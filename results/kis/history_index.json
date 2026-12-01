@@ -1,8 +1,15 @@
 {
-  "updated_at": "2026-12-01 13:17:08",
+  "updated_at": "2026-12-01 19:16:57",
   "retention_days": 30,
-  "total_records": 652,
+  "total_records": 653,
   "history": [
+    {
+      "date": "2026-12-01",
+      "time": "1916",
+      "filename": "kis_2026-12-01_1916.json",
+      "total_stocks": 0,
+      "signals": {}
+    },
     {
       "date": "2026-12-01",
       "time": "1317",
