@@ -1,8 +1,23 @@
 {
-  "updated_at": "2026-12-01 19:17:00",
+  "updated_at": "2026-12-02 09:45:19",
   "retention_days": 30,
-  "total_records": 653,
+  "total_records": 654,
   "history": [
+    {
+      "date": "2026-12-02",
+      "time": "0945",
+      "filename": "combined_2026-12-02_0945.json",
+      "total_stocks": 90,
+      "match_count": 0,
+      "avg_confidence": 0.0,
+      "signals": {
+        "적극매수": 0,
+        "매수": 0,
+        "중립": 0,
+        "매도": 0,
+        "적극매도": 0
+      }
+    },
     {
       "date": "2026-12-01",
       "time": "1916",
