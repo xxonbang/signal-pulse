@@ -1,7 +1,17 @@
 {
-  "updated_at": "2026-12-25T15:40:41.212890+09:00",
-  "total_records": 284,
+  "updated_at": "2026-12-28T15:40:44.818807+09:00",
+  "total_records": 285,
   "history": [
+    {
+      "date": "2026-12-28",
+      "filename": "simulation_2026-12-28.json",
+      "total_stocks": 0,
+      "category_counts": {
+        "vision": 0,
+        "kis": 0,
+        "combined": 0
+      }
+    },
     {
       "date": "2026-12-25",
       "filename": "simulation_2026-12-25.json",
